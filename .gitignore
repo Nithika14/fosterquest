@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Env (never commit LiveKit API key/secret)
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+
+# Logs and OS
+*.log
+.DS_Store
